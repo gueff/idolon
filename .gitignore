@@ -1,0 +1,15 @@
+.git
+.idea
+.bak
+.trash
+.env
+.test
+.ddev
+.phpstorm.meta.php
+gen
+composer.lock
+*.tar.gz
+vendor
+_gitPull.sh
+_gitPush.sh
+_phanlistcreate.sh

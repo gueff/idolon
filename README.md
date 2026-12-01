@@ -4,7 +4,7 @@ A PHP Image Server
 Idolon is a PHP Image Server that can be used to get variations of your original images. Idolon resizes on the fly, serves the resized result directly and also saves the result.
 
 ## Requirements
-- PHP 7
+- PHP 7, PHP 8
 - imagemagick's convert Method
     - therefore, get imagemagick installed on your Operating System
     - e.g. Linux:  `$ sudo apt-get install imagemagick`
@@ -15,7 +15,7 @@ create the composer.json file with following content:
 ~~~
 {
     "require": {
-        "gueff/idolon":"1.1.2"
+        "gueff/idolon":"1.1.3"
     }
 }
 ~~~

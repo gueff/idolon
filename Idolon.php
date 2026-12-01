@@ -97,7 +97,7 @@ class Idolon
     /**
      * prevent oversizing
      * @access protected 
-     * @var boolean
+     * @var bool
      */
     protected $_bPreventOversizing = true;
     
@@ -164,7 +164,7 @@ class Idolon
         (isset($aConfig['s404Base64Image'])) ? $this->_s404Base64Image = (string) $aConfig['s404Base64Image'] : false;
         (isset($aConfig['sImagePath'])) ? $this->_sImagePath = (string) $aConfig['sImagePath'] : false;
         $this->_sCachePath = (string) (isset($aConfig['sCachePath'])) ? $aConfig['sCachePath'] : $this->_sImagePath;
-        (isset($aConfig['bPreventOversizing'])) ? $this->_bPreventOversizing = (boolean) $aConfig['bPreventOversizing'] : true;
+        (isset($aConfig['bPreventOversizing'])) ? $this->_bPreventOversizing = (bool) $aConfig['bPreventOversizing'] : true;
         
         if (isset($aConfig['sImage']))
         {
@@ -513,7 +513,7 @@ class Idolon
     /**
      * returns false if requested image does not exist or x/y values not set
      * @access protected 
-     * @return boolean success
+     * @return bool success
      */
 	protected function essentialsGiven() : bool
 	{
@@ -549,7 +549,7 @@ class Idolon
 	/**
 	 * check if original image was updated
      * @access protected 
-	 * @return boolean renew
+	 * @return bool renew
 	 */
 	protected function imageRenewed() : bool
 	{
@@ -630,7 +630,7 @@ class Idolon
      * returns false if requested dimensions are faulty; auto redirect with corrected values if wanted
      * @access protected 
      * @param array $aDimension
-     * @return boolean success
+     * @return bool success
      */
 	protected function dimensionsValid(array $aDimension = array()) : bool
 	{
